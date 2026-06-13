@@ -56,13 +56,5 @@ The model is built using CatBoostRegressor and leverages temporal, spatial, and 
 
 The model successfully captures spatial and temporal demand variations through advanced feature engineering and gradient boosting techniques, achieving strong predictive performance under a cross-validation framework while maintaining robustness to distribution shifts and missing data.
 
-## Repository Structure
-
-* `train.csv` – Training dataset
-* `test.csv` – Test dataset
-* `gridlock_artifacts.pkl` – Feature engineering and encoding artifacts
-* `catboost_fold_*.cbm` – Trained CatBoost fold models
-* Training and inference scripts
-* EDA notebooks and utilities
 
 This project demonstrates a production-oriented machine learning workflow for structured tabular data, integrating data analysis, feature engineering, model development, validation, and deployment-ready artifacts.
