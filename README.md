@@ -52,6 +52,33 @@ The model is built using CatBoostRegressor and leverages temporal, spatial, and 
 7. Cross-Validated Model Training
 8. Prediction & Post-Processing
 
+## Dataset
+
+The dataset contains:
+- 77,299 training samples
+- 41,778 test samples
+- 1,249 unique geohashes
+
+Features include:
+- Geographical location (Geohash)
+- Temperature
+- Weather
+- Road Type
+- Number of Lanes
+- Landmarks
+- Large Vehicle Indicators
+- Timestamp Features
+
+## Results
+
+- 5-Fold Cross Validation
+- CatBoostRegressor (GPU)
+- Target Encoding
+- Frequency Encoding
+- Geohash Decoding
+- Cyclical Time Features
+- Robust handling of missing values and distribution shifts
+
 ## Results
 
 The model successfully captures spatial and temporal demand variations through advanced feature engineering and gradient boosting techniques, achieving strong predictive performance under a cross-validation framework while maintaining robustness to distribution shifts and missing data.
